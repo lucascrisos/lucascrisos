@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Lucas
 
-<!--
-**lucascrisos/lucascrisos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor apaixonado por transformar ideias em aplicações web funcionais e úteis para empresas.
 
-Here are some ideas to get you started:
+🤖 Entusiasta utilizador de IA — uso ferramentas de inteligência artificial no meu dia a dia de desenvolvimento para acelerar entregas, resolver problemas complexos e elevar a qualidade do código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Alguns dos meus projetos:
+- 🪙 **[interactive-dashboard](https://github.com/lucascrisos/interactive-dashboard)** — Dashboard interativo de criptomoedas, 100% client-side, com dados em tempo real, gráficos dinâmicos e tema claro/escuro.
+- 🌦️ **[apiweather](https://github.com/lucascrisos/apiweather)** — Aplicação de consulta de dados climáticos via API.
+- 🔗 **[apirest](https://github.com/lucascrisos/apirest)** — Projeto de integração e consumo de API REST.
+
+📍 São Paulo, Brasil
+🔗 [LinkedIn](https://www.linkedin.com/in/lucascrisos/)
+
+📫 Sempre aberto a novos desafios e colaborações!
